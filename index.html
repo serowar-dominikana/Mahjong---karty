@@ -49,6 +49,6 @@ function shuffle(){let left=tiles.filter(t=>!t.gone),types=left.map(t=>t.type);f
 function undo(){let last=history.pop();if(!last){$('message').textContent='Nie ma ruchu do cofnięcia.';return}last.forEach(id=>{let t=tiles.find(q=>q.id===id);t.gone=false});removed-=2;moves=Math.max(0,moves-1);selected=null;render();updateStats();$('message').textContent='Cofnięto ostatni ruch.'}
 $('new').onclick=deal;$('hint').onclick=hint;$('undo').onclick=undo;$('shuffle').onclick=shuffle;['theme','layout','difficulty'].forEach(id=>$(id).onchange=deal);
 setInterval(()=>{let s=Math.floor((Date.now()-start)/1000);$('time').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000);
-new ResizeObserver(render).observe(board);deal();
+new ResizeObserver(render).observe(board);deal();if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));}
 })();
 </script></body></html>
