@@ -1,1 +1,1 @@
-{"name":"Mahjong Solitaire","short_name":"Mahjong","start_url":"./","scope":"./","display":"standalone","background_color":"#0e352c","theme_color":"#173b32","description":"Mahjong Solitaire – gra logiczna offline","icons":[]}
+{"name":"Mahjong Solitaire","short_name":"Mahjong","start_url":"./","scope":"./","display":"standalone","background_color":"#0e352c","theme_color":"#173b32","description":"Mahjong Solitaire – gra logiczna offline","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
