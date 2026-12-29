@@ -1,4 +1,4 @@
-const CACHE='mahjong-solitaire-v7';
+const CACHE='mahjong-solitaire-v8';
 const FILES=['./','./index.html','./manifest.json'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
